@@ -1,0 +1,103 @@
+{
+ "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
+ "talk": [
+  {
+   "t": "봄에 정문 쪽 벚꽃길은 꼭 걸어 보세요. 1km쯤 꽃이 이어져요.",
+   "en": "Walk the cherry blossom road by the gate in spring. The flowers go on for about a kilometer."
+  },
+  {
+   "t": "여기가 해발 200미터가 넘어서 그런지 시내보다 늘 한결 서늘해요.",
+   "en": "We're over 200 meters up, so it always feels a bit cooler than downtown."
+  },
+  {
+   "t": "맑은 날엔 고개만 돌려도 한라산이 보여요. 그날은 괜히 기분이 좋아요.",
+   "en": "On clear days Hallasan is right there when you turn your head. Those days just feel better."
+  },
+  {
+   "t": "바람 센 날엔 우산보다 모자를 꽉 눌러 쓰는 게 나아요.",
+   "en": "On windy days a hat pulled down tight beats an umbrella."
+  },
+  {
+   "t": "5월 아라축전 때는 과제 걱정을 잠깐 내려놔요. 잠깐만요.",
+   "en": "During the Ara Festival in May I put my assignments down for a bit. Just a bit."
+  },
+  {
+   "t": "학교 나무가 비자나무래요. 제주에서 자라는 나무라 더 정이 가요.",
+   "en": "The school tree is the Japanese nutmeg yew. It grows here in Jeju, so I feel close to it."
+  },
+  {
+   "t": "시내 가는 버스 시간표는 외워 두는 게 좋아요. 놓치면 기다림이 길어요.",
+   "en": "Memorize the bus times into town. Miss one and the wait gets long."
+  },
+  {
+   "t": "해양과학대 친구는 바다 얘기만 나오면 눈이 반짝여요.",
+   "en": "My friend in Ocean Sciences lights up whenever anyone mentions the sea."
+  },
+  {
+   "t": "귤 철이 오면 어디선가 귤 한 봉지가 꼭 돌아다녀요.",
+   "en": "In tangerine season, a bag of tangerines always ends up going around somewhere."
+  },
+  {
+   "t": "교훈이 진리, 정의, 창조래요. 저는 오늘 과제 창조부터 할게요.",
+   "en": "The motto is truth, justice, creation. Today I'm starting with creating my assignment."
+  },
+  {
+   "t": "예전엔 캠퍼스가 용담이랑 서귀포에 나뉘어 있었대요. 1980년에 여기로 모였대요.",
+   "en": "The campus used to be split between Yongdam and Seogwipo. It all came together here in 1980."
+  },
+  {
+   "t": "1951년엔 제주향교 명륜당을 교실로 썼대요. 상상해 보면 좀 멋있어요.",
+   "en": "Back in 1951, classes met in the Myeongnyundang hall of Jeju Hyanggyo. Kind of cool to picture."
+  },
+  {
+   "t": "시험 기간엔 머릿속이 한라산 안개처럼 뿌예져요.",
+   "en": "During exams my head gets as foggy as Hallasan."
+  },
+  {
+   "t": "탐라문화연구소, 섬연구소 같은 이름을 보면 여기가 섬이라는 게 실감 나요.",
+   "en": "Names like the Tamna Culture Institute and the Island Research Institute remind me we're really on an island."
+  }
+ ],
+ "near": [
+  {
+   "rx": "도서관",
+   "t": "도서관 자리는 시험 기간에 금방 사라져요. 아침 일찍 와야 해요.",
+   "en": "Library seats vanish fast during exams. You have to come early."
+  },
+  {
+   "rx": "박물관",
+   "t": "박물관에 내왓당 무신도가 있대요. 오래 떠돌다 학교로 온 그림이래요.",
+   "en": "The museum keeps the Naewatdang shaman paintings. They wandered a long time before landing here."
+  },
+  {
+   "rx": "학생생활관",
+   "t": "생활관에서 창밖을 보면 한라산 쪽 하늘이 제일 먼저 눈에 들어와요.",
+   "en": "From the dorm window, the sky over Hallasan is the first thing I see."
+  },
+  {
+   "rx": "학생회관",
+   "t": "학생회관 앞에서 오늘 점심 메뉴로 친구랑 한참 고민했어요.",
+   "en": "My friend and I spent ages in front of the Student Center deciding on lunch."
+  },
+  {
+   "rx": "^본관$",
+   "t": "본관 앞을 지나면 괜히 낸 서류를 다시 확인하게 돼요.",
+   "en": "Walking past the Main Building always makes me recheck the forms I handed in."
+  },
+  {
+   "rx": "체육관",
+   "t": "체육관에서 땀 빼고 나오면 바람이 그렇게 시원할 수가 없어요.",
+   "en": "After a workout in the gym, the wind outside feels amazing."
+  },
+  {
+   "rx": "감귤화훼",
+   "t": "이 앞을 지나면 이상하게 귤이 먹고 싶어져요.",
+   "en": "Walking past here somehow makes me crave tangerines."
+  },
+  {
+   "rx": "아라뮤즈홀|음악관",
+   "t": "공연 있는 날엔 이 근처가 북적여요. 연습 소리도 자주 들려요.",
+   "en": "On show days it gets crowded around here. You hear rehearsals a lot too."
+  }
+ ]
+}
