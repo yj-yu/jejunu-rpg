@@ -211,3 +211,14 @@ window.SCHOOL.landmarks = [
  {"id": "hareubang", "kind": "hareubang", "at": [-50, -450], "name": ["돌하르방 한 쌍", "Pair of Dol Hareubang"], "about": ["제주 어디서나 만나는 돌하르방. 게임에서는 정문 안쪽에 한 쌍을 세워 두었어요.", "Stone grandfathers found all over Jeju. In the game a pair stands just inside the main gate."], "model": "models/landmarks/hareubang.json", "mh": 2.6},
  {"id": "mascot", "kind": "animal", "at": [30, -40]}
 ];
+
+/* 교내 셔틀(공용 school-routes.js): 공개 자료로 확인되는 교내 순환 노선이 없어 게임용으로 정한 정류장. [id, 한국어, English, 건물 이름, 건물이 없을 때 [x, z], 길에서 물러설 거리] */
+window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus loop shuttle"], stops: [
+    ["gate", "정문", "Main Gate", null, [-70, -460], 3.5],
+    ["hq", "본관", "Main Administration Bldg", "본관", null, 3.5],
+    ["union", "학생회관", "Student Center", "학생회관", null, 3.5],
+    ["lib", "중앙도서관", "Central Library", "중앙도서관", null, 3.5],
+    ["dorm", "학생생활관", "Dormitories", "학생생활관 3호관 B동", null, 3.5],
+    ["biz", "경상대학", "College of Economics and Commerce", "경상대학 1호관", null, 3.5],
+    ["eng", "공과대학", "College of Engineering", "공과대학 1호관", null, 3.5]
+  ] }, window.SCHOOL.shuttle || {});
