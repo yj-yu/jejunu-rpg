@@ -1,0 +1,153 @@
+/* school.js: 이 저장소의 학교 설정. 엔진 파일(world, player, rpg, ui, roles, main, i18n)은 모든 지거국 *-rpg 저장소가 같고,
+   학교마다 다른 것은 이 파일, content/*.json, tools/site.json, campus.json 뿐이다.
+   start: 정문 안쪽 시작 자리(site.json origin 기준 미터, x 동쪽 z 남쪽), yaw: 바라보는 쪽.
+   quests: {id, t:[한국어, English], rx(건물 이름 정규식) 또는 kind, goal, xp} */
+window.SCHOOL = {
+ "id": "jejunu",
+ "short": [
+  "제주대",
+  "JNU"
+ ],
+ "full": [
+  "제주대학교",
+  "Jeju National University"
+ ],
+ "campus": [
+  "아라캠퍼스",
+  "Ara campus"
+ ],
+ "start": [
+  9,
+  -56
+ ],
+ "yaw": -1.043,
+ "titles": [
+  [
+   1,
+   "새내기",
+   "Freshman"
+  ],
+  [
+   3,
+   "아라동 산책러",
+   "Ara-dong Stroller"
+  ],
+  [
+   5,
+   "캠퍼스 지도 장인",
+   "Campus Cartographer"
+  ],
+  [
+   8,
+   "아라연 벤치 단골",
+   "Arayeon Bench Regular"
+  ],
+  [
+   12,
+   "중도 단골",
+   "Library Regular"
+  ],
+  [
+   16,
+   "감귤 연구원",
+   "Tangerine Researcher"
+  ],
+  [
+   20,
+   "졸업 프로젝트 생존자",
+   "Capstone Survivor"
+  ],
+  [
+   25,
+   "권제오름 탐험가",
+   "Gwonje Oreum Explorer"
+  ],
+  [
+   30,
+   "제대 전설",
+   "JNU Legend"
+  ]
+ ],
+ "quests": [
+  {
+   "id": "lib",
+   "t": [
+    "중앙도서관과 디지털도서관 찾기",
+    "Find the Central Library and the Digital Library"
+   ],
+   "rx": "^중앙도서관$|^디지털도서관$",
+   "goal": 2,
+   "xp": 80
+  },
+  {
+   "id": "eng",
+   "t": [
+    "공과대학 호관 세 곳",
+    "Three engineering halls"
+   ],
+   "rx": "^공과대학 [0-9]호관$",
+   "goal": 3,
+   "xp": 90
+  },
+  {
+   "id": "sea",
+   "t": [
+    "해양과학대학 호관 세 곳",
+    "Three ocean science halls"
+   ],
+   "rx": "^해양과학대학 [0-9]호관$",
+   "goal": 3,
+   "xp": 90
+  },
+  {
+   "id": "hum",
+   "t": [
+    "인문대학, 사회과학대학, 경상대학 들러 보기",
+    "Humanities, Social Science and Business colleges"
+   ],
+   "rx": "^인문대학 1호관$|^사회과학대학$|^경상대학 1호관$",
+   "goal": 3,
+   "xp": 90
+  },
+  {
+   "id": "dorm",
+   "t": [
+    "학생생활관 네 곳 둘러보기",
+    "Tour four dorm buildings"
+   ],
+   "kind": "dorm",
+   "goal": 4,
+   "xp": 100
+  }
+ ],
+ "testBuilding": "본관"
+};
+document.documentElement.style.setProperty("--c1", "#0066b3");
+document.documentElement.style.setProperty("--c2", "#29a3d6");
+/* school-mascot: 학교 색과 상징물(mascot.js, loading.js가 읽는다). 출처는 mascot.source */
+Object.assign(window.SCHOOL, {
+ "colors": {
+  "main": "#0066b3",
+  "accent": "#ffa53b"
+ },
+ "mascot": {
+  "kind": "deer",
+  "name": [
+   "제록이",
+   "Jerogi"
+  ],
+  "about": [
+   "제주대 마스코트 제록이는 학교 상징동물인 사슴을 귀엽게 그린 캐릭터로, 2024년 이름 공모로 이름을 얻었어요.",
+   "Jerogi, JNU's mascot, is a cute deer based on the school's symbol animal, named in a 2024 contest."
+  ],
+  "source": "https://www.jejunews.com/news/articleView.html?idxno=2213041",
+  "emoji": "🦌"
+ }
+});
+
+/* school-landmarks: 대표 랜드마크(campus-landmarks.js가 읽는다). 자리는 OSM 노드와 길, 모양은 공개 자료 설명을 보고 단순화한 것 */
+window.SCHOOL.landmarks = [
+ {"id": "gate", "kind": "gate", "style": "arch", "at": [-70, -473.2], "name": ["제주대학교 정문", "JNU Main Gate"], "plate": ["제주대학교", "JEJU NATIONAL UNIVERSITY"], "about": ["제주대학교 정문. 학교 이름판 아래로 오늘도 많은 사람이 드나들어요.", "JNU Main Gate. Plenty of people pass under the school sign every day."]},
+ {"id": "hareubang", "kind": "hareubang", "at": [-50, -450], "name": ["돌하르방 한 쌍", "Pair of Dol Hareubang"], "about": ["제주 어디서나 만나는 돌하르방. 게임에서는 정문 안쪽에 한 쌍을 세워 두었어요.", "Stone grandfathers found all over Jeju. In the game a pair stands just inside the main gate."], "model": "models/landmarks/hareubang.json", "mh": 2.6},
+ {"id": "mascot", "kind": "animal", "at": [30, -40]}
+];
