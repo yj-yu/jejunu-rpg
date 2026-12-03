@@ -222,3 +222,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus l
     ["biz", "경상대학", "College of Economics and Commerce", "경상대학 1호관", null, 3.5],
     ["eng", "공과대학", "College of Engineering", "공과대학 1호관", null, 3.5]
   ] }, window.SCHOOL.shuttle || {});
+// 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
+window.SCHOOL.menu = [["고기국수", "Pork noodle soup", "🍜", 1.15, 150], ["몸국", "Seaweed pork soup", "🍲", 1.12, 190]];
