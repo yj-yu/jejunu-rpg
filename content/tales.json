@@ -1,0 +1,376 @@
+{
+ "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」.",
+ "trails": [
+  {
+   "id": "sancheon",
+   "icon": "🌲",
+   "n": "한라산 아래 신들의 자리",
+   "intro": "캠퍼스는 한라산 북쪽 기슭, 해발 200미터 위에 있다. 가까이엔 하늘에 제사를 올리던 터가 있고, 학교 박물관엔 신당에서 온 그림이 산다. 섬의 오래된 믿음을 따라 걸어 보자.",
+   "xp": 80,
+   "steps": [
+    {
+     "at": {
+      "poi": "^산천단"
+     },
+     "n": "산천단 곰솔",
+     "t": "백록담까지 오르기 험할 때 여기 제단을 차려 하늘에 제사를 지냈다고 전한다. 곁의 곰솔 여덟 그루는 1964년 천연기념물이 되었고, 큰 나무는 500살이 넘는다. 신이 이 나무를 타고 내려온다고 믿었다고 한다.",
+     "en": {
+      "n": "Sancheondan black pines",
+      "t": "When the climb to Baengnokdam was too hard, people set up an altar here to honor the heavens. The eight black pines beside it became a natural monument in 1964, the oldest over 500 years. People believed the gods came down by way of these trees."
+     }
+    },
+    {
+     "at": {
+      "area": "^권제오름$",
+      "spot": "peak"
+     },
+     "n": "권제오름",
+     "t": "캠퍼스 안에 화산이 만든 작은 오름이 있다. 300미터가 안 돼 산보다는 언덕 같아서, 공강 시간 산책으로 정상을 찍고 내려오는 사람도 있다.",
+     "en": {
+      "n": "Gwonjeoreum",
+      "t": "There's a little volcanic cone right on campus. Under 300 meters, it's more hill than mountain, and some people summit it on a free period between classes."
+     }
+    },
+    {
+     "at": {
+      "near": "^제주대학교 박물관$"
+     },
+     "n": "내왓당 무신도",
+     "t": "박물관엔 국가민속문화유산 내왓당 무신도 10폭이 있다. 신당이 헐린 뒤 오래 떠돌다 1963년 학교로 왔다. 제주 신들의 얼굴을 볼 수 있는 드문 그림이다.",
+     "en": {
+      "n": "Naewatdang shaman paintings",
+      "t": "The museum holds the ten Naewatdang paintings of gods, a national folklore heritage. After their shrine was torn down they wandered for years before arriving here in 1963. A rare chance to see the faces of Jeju's gods."
+     }
+    },
+    {
+     "at": {
+      "area": "^아라연$",
+      "spot": "pond"
+     },
+     "n": "아라연",
+     "t": "캠퍼스가 선 동네 이름 아라를 딴 연못. 신들 이야기를 듣고 나면 물가 벤치에서 한숨 돌리기 좋다.",
+     "en": {
+      "n": "Arayeon Pond",
+      "t": "A pond named after Ara, the neighborhood the campus sits in. After all those stories about gods, the bench by the water is a fine place to catch your breath."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "산천단 곰솔에 얽힌 옛 믿음은?",
+    "o": [
+     "하늘의 신이 나무를 타고 내려온다",
+     "나무를 안으면 시험에 붙는다",
+     "나무 수를 세면 비가 온다"
+    ],
+    "a": 0,
+    "en": {
+     "q": "What did people believe about the Sancheondan pines?",
+     "o": [
+      "Gods came down from the sky by way of the trees",
+      "Hugging them helps you pass exams",
+      "Counting them brings rain"
+     ]
+    }
+   },
+   "en": {
+    "n": "Where the Gods Sit Below Hallasan",
+    "intro": "Campus sits on Hallasan's northern slope, more than 200 meters up. Nearby is a site where people once honored the heavens, and the museum keeps paintings from a village shrine. Follow the island's old beliefs."
+   }
+  },
+  {
+   "id": "myeongnyun",
+   "icon": "🏫",
+   "n": "명륜당 교실에서 아라까지",
+   "intro": "1951년 이 학교의 첫 교실은 제주향교 명륜당이었다. 용담과 서귀포에 흩어졌던 캠퍼스는 1980년에야 이곳 아라에 모였다. 학교가 걸어온 길을 거꾸로 짚어 본다.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {
+      "poi": "^제주대학교입구$"
+     },
+     "n": "벚꽃길",
+     "t": "학교로 들어가는 길 1km쯤에 벚나무가 늘어서 있다. 봄이면 신입생보다 꽃 구경 온 사람이 먼저 학교에 도착한다.",
+     "en": {
+      "n": "Cherry blossom road",
+      "t": "Cherry trees line about a kilometer of the road into school. In spring, flower watchers get here before the freshmen do."
+     }
+    },
+    {
+     "at": {
+      "near": "^본관$",
+      "spot": "gate"
+     },
+     "n": "본관",
+     "t": "첫 학과는 국어국문, 영어영문, 법학, 축산 넷뿐이었다. 그 학교가 1980년 이 자리로 모였고, 이제 본관은 인공지능 융합 도서관으로 바꾸기로 했다.",
+     "en": {
+      "n": "Main Building",
+      "t": "The first departments were just four: Korean, English, law and animal husbandry. That school gathered on this site in 1980, and now the Main Building is set to become an AI convergence library."
+     }
+    },
+    {
+     "at": {
+      "near": "^중앙도서관$"
+     },
+     "n": "중앙도서관",
+     "t": "본관이 도서관이 되면 대학 본부는 지금의 중앙도서관으로 옮겨 오기로 했다. 두 건물이 서로 자리를 바꾸는 셈이다.",
+     "en": {
+      "n": "Central Library",
+      "t": "Once the Main Building becomes the library, university headquarters is set to move into the current Central Library. The two buildings are trading places."
+     }
+    },
+    {
+     "at": {
+      "near": "^제주대학교 박물관$"
+     },
+     "n": "박물관",
+     "t": "1967년 문을 연 박물관. 제주 사람들이 쓰던 살림 도구, 옷, 농기구가 모여 있다. 도구 하나하나에 섬살이 이야기가 묻어 있다.",
+     "en": {
+      "n": "Jeju National University Museum",
+      "t": "Opened in 1967, the museum gathers the household tools, clothes and farm gear islanders once used. Every tool carries a bit of island life."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "1951년 이 학교가 교실로 쓴 곳은?",
+    "o": [
+     "제주향교 명륜당",
+     "한라산 대피소",
+     "항구 창고"
+    ],
+    "a": 0,
+    "en": {
+     "q": "What did the school use as a classroom in 1951?",
+     "o": [
+      "Myeongnyundang at Jeju Hyanggyo",
+      "A Hallasan shelter",
+      "A harbor warehouse"
+     ]
+    }
+   },
+   "en": {
+    "n": "From Myeongnyundang to Ara",
+    "intro": "In 1951 the school's first classroom was Myeongnyundang at Jeju Hyanggyo, the old Confucian school. Campuses scattered across Yongdam and Seogwipo only came together here in Ara in 1980. Retrace the way the school came."
+   }
+  },
+  {
+   "id": "islandday",
+   "icon": "🍊",
+   "n": "섬 대학의 하루",
+   "intro": "귤 철이면 어디선가 귤 봉지가 돌고, 바다 얘기만 나오면 눈이 반짝이는 친구가 있다. 섬에 있는 학교라서 생기는 하루를 걸어 보자.",
+   "xp": 60,
+   "steps": [
+    {
+     "at": {
+      "poi": "^제주대학교 백두관식당$"
+     },
+     "n": "백두관식당",
+     "t": "한라산 기슭 학교 식당 이름이 백두관이다. 남쪽 끝에서 북쪽 끝 산 이름을 부르며 밥을 먹는 셈이다.",
+     "en": {
+      "n": "Baekdugwan cafeteria",
+      "t": "The cafeteria on Hallasan's slope is named Baekdugwan, after Baekdusan. You eat lunch at one end of the peninsula while calling the mountain at the other."
+     }
+    },
+    {
+     "at": {
+      "near": "^감귤화훼과학기술센터$"
+     },
+     "n": "감귤화훼과학기술센터",
+     "t": "제주 귤과 꽃을 연구하는 센터. 귤 이름 하나 붙이는 데도 품종 공부가 한가득 필요하다.",
+     "en": {
+      "n": "Citrus and Flower Science Center",
+      "t": "A center researching Jeju citrus and flowers. Even naming one tangerine variety takes a pile of study."
+     }
+    },
+    {
+     "at": {
+      "near": "^해양과학대학 1호관$"
+     },
+     "n": "해양과학대학",
+     "t": "바다와 수산을 배우는 학생이 많다. 산기슭 캠퍼스에서 바다를 공부하니, 실습 나가는 날은 늘 내리막부터 시작한다.",
+     "en": {
+      "n": "College of Ocean Sciences",
+      "t": "Plenty of students study the sea and fisheries here. Studying the ocean on a mountainside campus means every field trip starts downhill."
+     }
+    },
+    {
+     "at": {
+      "area": "^대운동장$",
+      "spot": "field"
+     },
+     "n": "대운동장",
+     "t": "해마다 5월이면 아라축전이 열린다. 바람 센 날이 많으니 축제 날 모자는 꼭 눌러 써야 한다.",
+     "en": {
+      "n": "Main Field",
+      "t": "The Ara Festival comes every May. Windy days are common, so hold on to your hat at the festival."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "제주대 축제 아라축전은 보통 언제 열릴까요?",
+    "o": [
+     "5월",
+     "2월",
+     "8월"
+    ],
+    "a": 0,
+    "en": {
+     "q": "When is JNU's Ara Festival usually held?",
+     "o": [
+      "May",
+      "February",
+      "August"
+     ]
+    }
+   },
+   "en": {
+    "n": "A Day at the Island University",
+    "intro": "In tangerine season a bag of them always seems to be going around, and there's always a friend whose eyes light up at any mention of the sea. Walk a day that only happens at an island school."
+   }
+  }
+ ],
+ "finds": [
+  {
+   "id": "jerogi",
+   "icon": "🦌",
+   "n": "제록이 뿔",
+   "d": "학교 상징 사슴 제록이의 뿔 모양 머리띠. 이름은 2024년 공모에서 616표 가운데 313표를 받았다.",
+   "at": {
+    "near": "^학생회관$"
+   },
+   "en": {
+    "n": "Jerogi antlers",
+    "d": "An antler headband from Jerogi, the school's deer. The name won 313 of 616 votes in a 2024 contest."
+   }
+  },
+  {
+   "id": "tangerine",
+   "icon": "🍊",
+   "n": "귤 한 알",
+   "d": "감귤센터 근처에서 굴러온 귤. 누가 봉지째 돌리다 하나 떨어뜨렸다.",
+   "at": {
+    "near": "^감귤화훼과학기술센터$"
+   },
+   "en": {
+    "n": "A tangerine",
+    "d": "Rolled over from near the citrus center. Someone passing a bag around dropped one."
+   }
+  },
+  {
+   "id": "blossom",
+   "icon": "🌸",
+   "n": "벚꽃잎",
+   "d": "1km 벚꽃길에서 날아온 꽃잎.",
+   "at": {
+    "poi": "^제주대학교입구$"
+   },
+   "en": {
+    "n": "Cherry petal",
+    "d": "Blown in from the one kilometer cherry road."
+   }
+  },
+  {
+   "id": "pinecone",
+   "icon": "🌰",
+   "n": "곰솔 솔방울",
+   "d": "500살 넘은 산천단 곰솔 아래서 주운 솔방울.",
+   "at": {
+    "poi": "^산천단"
+   },
+   "en": {
+    "n": "Black pine cone",
+    "d": "Picked up under the Sancheondan pines, some over 500 years old."
+   }
+  },
+  {
+   "id": "bija",
+   "icon": "🌿",
+   "n": "비자나무 잎",
+   "d": "학교 나무 비자나무의 잎. 제주에서 자라는 나무다.",
+   "at": {
+    "near": "^본관$"
+   },
+   "en": {
+    "n": "Nutmeg yew sprig",
+    "d": "A sprig of the school tree, the Japanese nutmeg yew that grows on Jeju."
+   }
+  },
+  {
+   "id": "godcard",
+   "icon": "🖼️",
+   "n": "무신도 엽서",
+   "d": "내왓당 무신도 10폭 가운데 한 폭을 담은 엽서.",
+   "at": {
+    "near": "^제주대학교 박물관$"
+   },
+   "en": {
+    "n": "Shrine painting postcard",
+    "d": "A postcard of one of the ten Naewatdang paintings."
+   }
+  },
+  {
+   "id": "scoria",
+   "icon": "🪨",
+   "n": "오름 송이 한 조각",
+   "d": "권제오름 산책길에서 주운 붉은 화산석.",
+   "at": {
+    "area": "^권제오름$"
+   },
+   "en": {
+    "n": "Oreum scoria",
+    "d": "A red volcanic pebble from the Gwonjeoreum path."
+   }
+  },
+  {
+   "id": "conch",
+   "icon": "🐚",
+   "n": "소라 껍데기",
+   "d": "해양과학대학 실습에서 나온 소라 껍데기. 귀에 대면 바다 소리가 난다.",
+   "at": {
+    "near": "^해양과학대학 1호관$"
+   },
+   "en": {
+    "n": "Conch shell",
+    "d": "From an ocean sciences lab. Hold it to your ear for the sea."
+   }
+  },
+  {
+   "id": "baekdu",
+   "icon": "🎫",
+   "n": "백두관 식권",
+   "d": "한라산 기슭에서 백두산 이름을 단 식당의 식권.",
+   "at": {
+    "poi": "^제주대학교 백두관식당$"
+   },
+   "en": {
+    "n": "Baekdugwan meal ticket",
+    "d": "A ticket for the cafeteria named after Baekdusan, on Hallasan's slope."
+   }
+  },
+  {
+   "id": "hat",
+   "icon": "🧢",
+   "n": "바람에 날린 모자",
+   "d": "센 바람에 날아와 운동장 구석에 걸린 모자.",
+   "at": {
+    "area": "^대운동장$"
+   },
+   "en": {
+    "n": "Windblown cap",
+    "d": "Blown across by a strong gust and caught in a corner of the field."
+   }
+  },
+  {
+   "id": "muse",
+   "icon": "🎻",
+   "n": "아라뮤즈홀 공연표",
+   "d": "아라뮤즈홀 공연 표 반쪽.",
+   "at": {
+    "near": "^아라뮤즈홀$"
+   },
+   "en": {
+    "n": "Ara Muse Hall ticket stub",
+    "d": "Half a ticket from a show at Ara Muse Hall."
+   }
+  }
+ ]
+}
