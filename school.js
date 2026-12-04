@@ -224,3 +224,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus l
   ] }, window.SCHOOL.shuttle || {});
 // 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
 window.SCHOOL.menu = [["고기국수", "Pork noodle soup", "🍜", 1.15, 150], ["몸국", "Seaweed pork soup", "🍲", 1.12, 190]];
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 제주대 본관 리모델링 기사(뉴시스 2025), 중앙디지털도서관 개관 기사(2017), 위키미디어 공용 사진 목록. 80년대 아라동으로 옮긴 뒤 지은 흰색, 회색 콘크리트 강의동이 대부분이라 띠창 위주, 새 도서관과 아라뮤즈홀은 유리(재질 서술 자료는 적음)
+window.SCHOOL.facades = { mix: {"ribbon": 0.6, "stone": 0.2, "brick": 0.1, "glass": 0.1}, names: [["^본관$", "stone"], ["디지털도서관|아라뮤즈홀", "glass"], ["중앙도서관", "stone"], ["약학대학|법학전문대학원|의과대학|통번역대학원", "stone"], ["인재양성관|학생생활관|게스트하우스", "dorm"], ["학생회관", "ribbon"]], tint: {"ribbon": "#eeebe4"} };
