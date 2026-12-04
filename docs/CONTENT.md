@@ -33,3 +33,4 @@
 | 본관을 인공지능 융합 도서관으로, 대학 본부는 중앙도서관 자리로 옮기는 계획 | 뉴시스 2025-05-20 https://mobile.newsis.com/view/NISX20250520_0003183137 (2026-12-04 확인) |
 | 마스코트 제록이 이름 공모(616표 가운데 313표) | 제주일보 https://www.jejunews.com/news/articleView.html?idxno=2213041 (2026-12-04 확인) |
 | 백두관식당, 아라연, 아라뮤즈홀, 감귤화훼과학기술센터 이름과 위치 | OpenStreetMap |
+- 동아리: http://news.jejunu.ac.kr/news/articleView.html?idxno=10476

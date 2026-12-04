@@ -508,5 +508,20 @@
     ]
    }
   }
+ ],
+ "clubs": [
+  {
+   "n": "로망스 기타회",
+   "d": "어쿠스틱 기타 동아리. 학생회관 복도에서 저녁마다 합주하며 12월 정기연주회를 준비한다.",
+   "en": {
+    "n": "Romance Guitar Club",
+    "d": "An acoustic guitar club. They rehearse every evening in the student center hallway, getting ready for the December concert."
+   }
+  },
+  null,
+  null,
+  null,
+  null,
+  null
  ]
 }
