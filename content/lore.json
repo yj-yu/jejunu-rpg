@@ -56,6 +56,18 @@
   {
    "t": "탐라문화연구소, 섬연구소 같은 이름을 보면 여기가 섬이라는 게 실감 나요.",
    "en": "Names like the Tamna Culture Institute and the Island Research Institute remind me we're really on an island."
+  },
+  {
+   "t": "조별 과제 주제가 섬이라니, 제주에서는 캠퍼스 밖도 참고문헌 같아요.",
+   "en": "Our group project is about islands. In Jeju, even the world outside campus feels like a reference book."
+  },
+  {
+   "t": "오늘 바람이 연구 노트를 한 장 넘겨 줬어요. 다음 페이지도 읽으라는 뜻인가 봐요.",
+   "en": "The wind turned a page of my research notebook. Maybe it's telling me to keep reading."
+  },
+  {
+   "t": "친구한테 귤 한 개를 건넸더니 과제 얘기가 잠깐 멈췄어요. 작은 평화 협정이에요.",
+   "en": "I handed a friend a tangerine and we stopped talking about assignments for a moment. A tiny peace treaty."
   }
  ],
  "near": [
@@ -98,6 +110,26 @@
    "rx": "아라뮤즈홀|음악관",
    "t": "공연 있는 날엔 이 근처가 북적여요. 연습 소리도 자주 들려요.",
    "en": "On show days it gets crowded around here. You hear rehearsals a lot too."
+  },
+  {
+   "rx": "해양과학대학",
+   "t": "바닷물 표본에 날짜와 장소를 먼저 적어 두래요. 이름 없는 표본은 연구실의 미스터리가 되니까요.",
+   "en": "Label seawater samples with a date and place first. An unlabeled sample becomes a lab mystery."
+  },
+  {
+   "rx": "감귤화훼과학기술센터",
+   "t": "같은 귤이라도 크기와 당도를 비교하다 보면 한 바구니가 연구 노트 한 권이 되겠어요.",
+   "en": "Compare the sizes and sweetness of tangerines and a whole basket could fill a research notebook."
+  },
+  {
+   "rx": "박물관",
+   "t": "옛 농기구를 보니 제주에서 살아온 사람들의 손길을 상상하게 돼요. 설명도 천천히 읽어 봐야겠어요.",
+   "en": "Those old farm tools make me imagine the hands that worked them in Jeju. I want to read the labels slowly."
+  },
+  {
+   "rx": "친환경농업연구소|생명자원과학대학",
+   "t": "오늘의 관찰은 잎 한 장부터. 작은 차이를 기록하는 일이 연구의 시작이래요.",
+   "en": "Today's observation starts with a single leaf. Recording small differences is where research begins."
   }
  ],
  "seasons": [
@@ -242,6 +274,42 @@
    "xp": 50,
    "say": "겨울엔 한라산에 눈이 쌓인 게 학교에서도 보여요.",
    "sayEn": "In winter you can see snow on Hallasan right from campus."
+  },
+  {
+   "id": "island-notebook",
+   "months": [
+    3,
+    4,
+    9,
+    10
+   ],
+   "icon": "📓",
+   "t": "섬의 생활 기록",
+   "en": "Island life notebook",
+   "hint": "제주대학교 박물관에 들러 섬의 생활사를 살펴보기",
+   "hintEn": "Visit the university museum and explore island life",
+   "rx": "제주대학교 박물관",
+   "xp": 55,
+   "say": "이번 달 게임 탐방 목표는 박물관이에요. 옛 생활 도구에서 제주 이야기를 찾아봐요.",
+   "sayEn": "This month's game exploration goal is the museum. Look for Jeju stories in everyday objects."
+  },
+  {
+   "id": "ocean-notebook",
+   "months": [
+    1,
+    2,
+    7,
+    8
+   ],
+   "icon": "🌊",
+   "t": "바다 연구 수첩",
+   "en": "Ocean research notebook",
+   "hint": "해양과학대학 건물을 찾아 연구 수첩의 첫 장 채우기",
+   "hintEn": "Visit an Ocean Sciences building to fill the first page of your research notebook",
+   "rx": "해양과학대학",
+   "xp": 55,
+   "say": "방학 탐방 미션은 바다 연구 수첩이에요. 해양과학대학에 들러 첫 장을 채워 보세요.",
+   "sayEn": "Your break-time exploration mission is the ocean notebook. Visit Ocean Sciences to fill the first page."
   }
  ]
 }

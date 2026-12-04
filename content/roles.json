@@ -162,11 +162,11 @@
     },
     {
      "b": "감귤화훼과학기술센터",
-     "t": "감귤화훼과학기술센터에서 늦은 점심(E)",
-     "say": "식판을 들고 앉으니 오늘 처음으로 휴대폰을 내려놓는다.",
+     "t": "감귤화훼과학기술센터에서 연구 교류(E)",
+     "say": "감귤 연구 이야기를 듣고, 표본을 비교할 때 관찰 기록이 왜 중요한지 생각해 본다.",
      "en": {
-      "t": "Late lunch at Citrus and Flower Science Center (E)",
-      "say": "Tray in hand, you put your phone down for the first time today."
+      "t": "Exchange research ideas at the Citrus and Flower Science Center (E)",
+      "say": "You hear about citrus research and consider why careful observation records matter when comparing samples."
      }
     },
     {
