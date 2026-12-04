@@ -372,5 +372,141 @@
     "d": "Half a ticket from a show at Ara Muse Hall."
    }
   }
+ ],
+ "folks": [
+  {
+   "id": "sancheonwalker",
+   "icon": "🌲",
+   "n": "산천단 곰솔 산책 주민",
+   "role": "아침마다 곰솔 아래를 걷는 동네 주민",
+   "at": {
+    "poi": "^산천단"
+   },
+   "trail": "sancheon",
+   "find": "pinecone",
+   "lines": [
+    "아이고, 일찍 나왔네. 나는 날마다 이 곰솔 아래를 걸어요.",
+    "옛날엔 백록담까지 오르기 험하면 여기 제단을 차려서 하늘에 제사를 지냈다고 하지.",
+    "곰솔 여덟 그루가 1964년에 천연기념물이 됐어요. 큰 나무는 500살이 넘었다니, 나보다 한참 어른이지.",
+    "신이 이 나무를 타고 내려온다고 믿었대요. 솔방울 하나 떨어져 있으면 가져가요. 복 받을 거야."
+   ],
+   "en": {
+    "n": "Sancheondan pine walker",
+    "role": "A neighbor who walks under the black pines every morning",
+    "lines": [
+     "My, you're up early. I walk under these black pines every day.",
+     "Long ago, when the climb to Baengnokdam was too rough, people set up an altar here to pray to the sky.",
+     "These eight pines became a natural monument in 1964. The big one is over 500 years old, a real elder.",
+     "People believed the gods came down along these trees. If you find a pinecone, take it. It'll bring you luck."
+    ]
+   }
+  },
+  {
+   "id": "jerogisuit",
+   "icon": "🦌",
+   "n": "제록이 인형탈 응원단",
+   "role": "아라축전 날 사슴 탈을 쓰고 손을 흔드는 응원단원",
+   "at": {
+    "near": "^학생회관$"
+   },
+   "trail": "islandday",
+   "find": "jerogi",
+   "lines": [
+    "안녕! 나는 제록이야. 학교 상징 사슴이지.",
+    "내 이름은 2024년 공모에서 정해졌어. 616표 가운데 313표, 아슬아슬하게 과반이야.",
+    "5월 아라축전 땐 대운동장에 있어. 바람이 세니까 그날은 모자 꼭 눌러 써.",
+    "뿔 모양 머리띠를 이 근처에서 잃어버렸는데, 보이면 너 써도 돼."
+   ],
+   "en": {
+    "n": "Jerogi mascot cheerleader",
+    "role": "A cheer squad member who waves in a deer suit during the Ara Festival",
+    "lines": [
+     "Hi! I'm Jerogi, the school's deer.",
+     "My name was picked in a 2024 contest: 313 out of 616 votes. Just barely a majority.",
+     "During the Ara Festival in May I'm on the main field. It's windy, so hold on to your hat that day.",
+     "I lost an antler headband around here. If you see it, you can wear it."
+    ]
+   }
+  },
+  {
+   "id": "baekduregular",
+   "icon": "🍚",
+   "n": "백두관 점심 단골",
+   "role": "하루 한 끼는 꼭 백두관에서 먹는 2학년",
+   "at": {
+    "poi": "^제주대학교 백두관식당$"
+   },
+   "find": "baekdu",
+   "lines": [
+    "한라산 기슭에서 백두관 밥을 먹는다는 게 아직도 좀 웃겨요.",
+    "남쪽 끝 학교에서 북쪽 끝 산 이름을 부르며 밥을 먹는 셈이잖아요.",
+    "귤 철엔 식당 앞에서도 누가 귤 봉지를 돌려요. 받으면 하나만 가져가는 게 예의예요.",
+    "식권 하나 흘린 사람이 있던데, 주우면 맛있게 드세요."
+   ],
+   "en": {
+    "n": "Baekdu Hall regular",
+    "role": "A sophomore who eats at least one meal a day at Baekdu Hall",
+    "lines": [
+     "Eating at a place named after Baekdusan, at the foot of Hallasan, still makes me laugh a little.",
+     "A school at the southern tip, eating under the name of the mountain at the northern tip.",
+     "In tangerine season someone always passes a bag around outside the cafeteria. Polite thing is to take just one.",
+     "Someone dropped a meal ticket here. If you find it, enjoy your lunch."
+    ]
+   }
+  },
+  {
+   "id": "oceanstudent",
+   "icon": "🐚",
+   "n": "해양과학대학 실습생",
+   "role": "실습 장비를 들고 버스 정류장으로 내려가는 3학년",
+   "at": {
+    "near": "^해양과학대학 1호관$"
+   },
+   "trail": "islandday",
+   "find": "conch",
+   "lines": [
+    "산기슭에서 바다를 공부하니까 실습 가는 날은 늘 내리막부터 시작해요.",
+    "돌아올 땐 오르막이에요. 바다보다 이 언덕이 더 힘들다는 사람도 있어요.",
+    "그래도 바다 얘기만 나오면 저도 모르게 말이 빨라져요. 섬에 있는 학교라 그런가 봐요.",
+    "지난 실습에서 나온 소라 껍데기를 근처에 두고 왔어요. 귀에 대 보면 바다 소리가 나요."
+   ],
+   "en": {
+    "n": "Ocean Sciences trainee",
+    "role": "A junior carrying field gear down to the bus stop",
+    "lines": [
+     "We study the ocean from a mountainside, so every field trip starts downhill.",
+     "Coming back is all uphill. Some people say this slope is harder than the sea.",
+     "Still, whenever the ocean comes up I start talking faster. Must be because we're on an island.",
+     "I left a conch shell from the last field trip nearby. Hold it to your ear and you'll hear the sea."
+    ]
+   }
+  },
+  {
+   "id": "alumnus",
+   "icon": "🎓",
+   "n": "명륜당을 기억하는 동문",
+   "role": "오랜만에 모교를 찾은 졸업생",
+   "at": {
+    "near": "^본관$"
+   },
+   "trail": "myeongnyun",
+   "find": "bija",
+   "lines": [
+    "오랜만에 왔네요. 이 학교 첫 교실이 제주향교 명륜당이었다는 거 아세요? 1951년 얘기예요.",
+    "처음엔 국어국문, 영어영문, 법학, 축산 네 학과뿐이었어요. 용담, 서귀포에 흩어져 있다가 1980년에 이 아라로 모였고요.",
+    "본관이 도서관이 되고 본부가 지금 도서관 자리로 간대요. 두 건물이 자리를 바꾸는 거죠.",
+    "본관 앞 비자나무도 한번 봐 주세요. 학교 나무예요."
+   ],
+   "en": {
+    "n": "Alumnus who remembers Myeongnyundang",
+    "role": "A graduate visiting the old campus after a long time",
+    "lines": [
+     "It's been a while. Did you know this school's first classroom was Myeongnyundang at Jeju Hyanggyo? Back in 1951.",
+     "There were only four departments then: Korean, English, Law and Animal Science. They were scattered in Yongdam and Seogwipo until gathering here in Ara in 1980.",
+     "They say the main building will become a library and the administration will move into the current library. The two buildings swap places.",
+     "Take a look at the nutmeg yew by the main building too. It's the school tree."
+    ]
+   }
+  }
  ]
 }
