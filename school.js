@@ -207,7 +207,7 @@ Object.assign(window.SCHOOL, {
 
 /* school-landmarks: 대표 랜드마크(campus-landmarks.js가 읽는다). 자리는 OSM 노드와 길, 모양은 공개 자료 설명을 보고 단순화한 것 */
 window.SCHOOL.landmarks = [
- {"id": "gate", "kind": "gate", "style": "arch", "at": [-70, -473.2], "name": ["제주대학교 정문", "JNU Main Gate"], "plate": ["제주대학교", "JEJU NATIONAL UNIVERSITY"], "about": ["제주대학교 정문. 학교 이름판 아래로 오늘도 많은 사람이 드나들어요.", "JNU Main Gate. Plenty of people pass under the school sign every day."]},
+ {"id": "gate", "kind": "gate", "style": "parts", "at": [-70, -473.2], "name": ["제주대학교 정문", "JNU Main Gate"], "plate": ["제주대학교", "JEJU NATIONAL UNIVERSITY"], "about": ["아라캠퍼스 입구는 따로 문을 세우지 않은 넓은 로터리예요. 길가에 구멍 숭숭한 현무암 이름돌과 낮은 돌담이 있어요.", "Ara campus opens onto a wide roundabout with no gate frame. A porous basalt name stone and low stone walls line the roadside."], "w": 8, "parts": [{"t": "ball", "s": [1, 1], "p": [-11, 1.1, 1], "c": "#3c3b39", "k": [2.4, 1.3, 1.1]}, {"t": "plate", "s": [3.6, 0.8], "p": [-11, 1.3, 2.15], "bg": "#3c3b39", "fg": "#efeae0"}, {"t": "box", "s": [10, 1.0, 0.7], "p": [-18, 0.5, 0], "c": "#45433f", "rep": [1, 0, 0, 0]}, {"t": "ball", "s": [0.35, 1], "p": [-14, 1.1, 0], "c": "#4b4945", "rep": [8, -1.1, 0, 0]}, {"t": "box", "s": [10, 1.0, 0.7], "p": [18, 0.5, 0], "c": "#45433f"}, {"t": "ball", "s": [0.35, 1], "p": [14, 1.1, 0], "c": "#4b4945", "rep": [8, 1.1, 0, 0]}]},
  {"id": "hareubang", "kind": "hareubang", "at": [-50, -450], "name": ["돌하르방 한 쌍", "Pair of Dol Hareubang"], "about": ["제주 어디서나 만나는 돌하르방. 게임에서는 정문 안쪽에 한 쌍을 세워 두었어요.", "Stone grandfathers found all over Jeju. In the game a pair stands just inside the main gate."], "model": "models/landmarks/hareubang.json", "mh": 2.6},
  {"id": "mascot", "kind": "animal", "at": [30, -40]}
 ];
