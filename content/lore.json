@@ -68,6 +68,22 @@
   {
    "t": "친구한테 귤 한 개를 건넸더니 과제 얘기가 잠깐 멈췄어요. 작은 평화 협정이에요.",
    "en": "I handed a friend a tangerine and we stopped talking about assignments for a moment. A tiny peace treaty."
+  },
+  {
+   "t": "아라호 타고 실습 나간 친구가 돌아오면 바다 이야기가 한 보따리예요.",
+   "en": "When a friend comes back from training on the ship Ara, they bring a sackful of sea stories."
+  },
+  {
+   "t": "육지 친구들은 제주 사는 거 부러워하는데, 저는 육지 택배비가 부러워요.",
+   "en": "Mainland friends envy island life. I envy their shipping fees."
+  },
+  {
+   "t": "오름 하나씩 오르는 게 졸업 전 목표예요. 아직 세 개째예요.",
+   "en": "My goal before graduating is to climb the oreum one by one. I'm on number three."
+  },
+  {
+   "t": "한라산에 첫눈 내린 날엔 수업 시작 전에 다들 창밖부터 봐요.",
+   "en": "On the day of Hallasan's first snow, everyone looks out the window before class starts."
   }
  ],
  "near": [
@@ -130,6 +146,61 @@
    "rx": "친환경농업연구소|생명자원과학대학",
    "t": "오늘의 관찰은 잎 한 장부터. 작은 차이를 기록하는 일이 연구의 시작이래요.",
    "en": "Today's observation starts with a single leaf. Recording small differences is where research begins."
+  },
+  {
+   "rx": "통번역대학원",
+   "t": "통번역대학원 복도에선 한 문장이 몇 개 언어로 되풀이돼 들려요. 메아리 같아요.",
+   "en": "In the interpretation school hallway, one sentence echoes back in several languages."
+  },
+  {
+   "rx": "수의과대학|동물병원",
+   "t": "동물병원 대기실 앞에선 보호자보다 강아지가 더 의젓하게 기다려요.",
+   "en": "Outside the animal hospital, the dogs wait more patiently than their owners."
+  },
+  {
+   "rx": "간호대학",
+   "t": "간호대 실습실 불이 늦게까지 켜져 있으면 다음 날 실기 시험이래요.",
+   "en": "When the nursing lab stays lit late, there's a practical exam the next day."
+  },
+  {
+   "rx": "^의과대학$|약학대학",
+   "t": "의대랑 약대 건물 사이를 지나는 사람들은 하나같이 두꺼운 책을 끼고 있어요.",
+   "en": "Everyone walking between the medicine and pharmacy buildings carries a thick book."
+  },
+  {
+   "rx": "사범대학",
+   "t": "사범대 앞 벤치에서 모의 수업 대본을 중얼중얼 외우는 소리가 들려요.",
+   "en": "On the education college bench, someone is quietly rehearsing a mock lesson."
+  },
+  {
+   "rx": "중앙도서관|디지털도서관",
+   "t": "도서관 창가에서 한라산 쪽 구름 흘러가는 걸 보다 보면 한 시간이 금방이에요.",
+   "en": "Watching clouds drift over Hallasan from the library window, an hour vanishes."
+  },
+  {
+   "rx": "백두관식당",
+   "t": "백두관식당 줄이 길어도 다들 느긋해요. 기다리는 동안 오늘 메뉴를 미리 구경하거든요.",
+   "en": "Even with a long line at Baekdu Hall cafeteria, nobody minds. It's time to scout today's menu."
+  },
+  {
+   "rx": "대운동장",
+   "t": "대운동장에서 뛰다 보면 바람이 앞에서 밀었다 뒤에서 밀었다 해요.",
+   "en": "Running on the big field, the wind pushes from the front, then from behind."
+  },
+  {
+   "rx": "야외음악당",
+   "t": "야외음악당 계단에 앉아 귤 까먹으면서 리허설 구경하는 게 소확행이에요.",
+   "en": "Peeling a tangerine on the outdoor stage steps while watching rehearsal is a small joy."
+  },
+  {
+   "rx": "공과대학",
+   "t": "공대 건물 옥상에 올라가면 저 멀리 바다가 살짝 보인대요. 아직 확인은 못 했어요.",
+   "en": "They say you can glimpse the sea from the engineering building roof. Haven't checked yet."
+  },
+  {
+   "rx": "원자력과학기술연구소",
+   "t": "연구소 앞 길은 유난히 조용해요. 생각 정리하며 걷기 좋아요.",
+   "en": "The road by the research institute is especially quiet. Good for walking and thinking."
   }
  ],
  "seasons": [

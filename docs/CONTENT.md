@@ -34,3 +34,11 @@
 | 마스코트 제록이 이름 공모(616표 가운데 313표) | 제주일보 https://www.jejunews.com/news/articleView.html?idxno=2213041 (2026-12-04 확인) |
 | 백두관식당, 아라연, 아라뮤즈홀, 감귤화훼과학기술센터 이름과 위치 | OpenStreetMap |
 - 동아리: http://news.jejunu.ac.kr/news/articleView.html?idxno=10476
+
+## 다듬기 출처 (2026-12-04)
+
+| 내용 | 출처 |
+| --- | --- |
+| 통번역대학원 2000년 3월 개원(국립대 처음), 제주대학교병원 2009년 아라동 이전, 3,000톤급 실습선 아라호, 수의과대학 2018년 2주기 인증(국립 수의대 처음) | 제주대학교 영문 안내서(Times Higher Education 게재) https://www.timeshighereducation.com/sites/default/files/institution_downloads/jeju-jnu_prospectus_the_great_step_english_0.pdf (2026-12-04 확인) |
+
+`content/lore.json`에 새로 더한 near, talk 대사는 지어낸 분위기 문장이다. 확인된 사실은 facts.json에만 넣었다.
