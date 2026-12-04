@@ -311,5 +311,70 @@
    "say": "방학 탐방 미션은 바다 연구 수첩이에요. 해양과학대학에 들러 첫 장을 채워 보세요.",
    "sayEn": "Your break-time exploration mission is the ocean notebook. Visit Ocean Sciences to fill the first page."
   }
- ]
+ ],
+ "fortune": {
+  "lines": [
+   {
+    "t": "시내 가는 버스를 한 대도 놓치지 않는 날.",
+    "en": "A day you don't miss a single bus into town."
+   },
+   {
+    "t": "바람이 세도 오늘은 모자가 머리에 붙어 있다.",
+    "en": "The wind is strong, but your hat stays put today."
+   },
+   {
+    "t": "누가 귤 한 봉지 들고 와 과방에 돌린다. 하나는 내 몫.",
+    "en": "Someone brings a bag of tangerines to the department room. One is yours."
+   },
+   {
+    "t": "백두관 식당에 좋아하는 반찬이 나온다.",
+    "en": "Your favorite side dish shows up at the Baekdu Hall cafeteria."
+   },
+   {
+    "t": "구름이 걷혀 학교에서 한라산 꼭대기가 보인다.",
+    "en": "The clouds part and you can see the top of Hallasan from campus."
+   },
+   {
+    "t": "아라연 벤치에 앉으면 막혔던 생각이 풀린다.",
+    "en": "Sit on a bench by Arayeon and your stuck thoughts loosen."
+   }
+  ],
+  "items": [
+   {
+    "i": "🍊",
+    "n": "감귤 한 봉지",
+    "en": {
+     "n": "A bag of tangerines"
+    }
+   },
+   {
+    "i": "🦌",
+    "n": "제록이 뿔 머리띠",
+    "en": {
+     "n": "Jerogi antler headband"
+    }
+   },
+   {
+    "i": "🐚",
+    "n": "소라 껍데기",
+    "en": {
+     "n": "Conch shell"
+    }
+   },
+   {
+    "i": "🌋",
+    "n": "붉은 송이 한 조각",
+    "en": {
+     "n": "A piece of red scoria"
+    }
+   },
+   {
+    "i": "🌸",
+    "n": "벚꽃길 엽서",
+    "en": {
+     "n": "Cherry blossom road postcard"
+    }
+   }
+  ]
+ }
 }

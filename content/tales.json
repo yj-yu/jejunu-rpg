@@ -234,12 +234,14 @@
    "icon": "🦌",
    "n": "제록이 뿔",
    "d": "학교 상징 사슴 제록이의 뿔 모양 머리띠. 이름은 2024년 공모에서 616표 가운데 313표를 받았다.",
+   "h": "새내기 안내 포스터가 가득한 회관",
    "at": {
     "near": "^학생회관$"
    },
    "en": {
     "n": "Jerogi antlers",
-    "d": "An antler headband from Jerogi, the school's deer. The name won 313 of 616 votes in a 2024 contest."
+    "d": "An antler headband from Jerogi, the school's deer. The name won 313 of 616 votes in a 2024 contest.",
+    "h": "The hall packed with freshman posters"
    }
   },
   {
@@ -247,12 +249,14 @@
    "icon": "🍊",
    "n": "귤 한 알",
    "d": "감귤센터 근처에서 굴러온 귤. 누가 봉지째 돌리다 하나 떨어뜨렸다.",
+   "h": "귤과 꽃을 연구하는 센터 앞",
    "at": {
     "near": "^감귤화훼과학기술센터$"
    },
    "en": {
     "n": "A tangerine",
-    "d": "Rolled over from near the citrus center. Someone passing a bag around dropped one."
+    "d": "Rolled over from near the citrus center. Someone passing a bag around dropped one.",
+    "h": "Outside the center that studies citrus and flowers"
    }
   },
   {
@@ -260,12 +264,14 @@
    "icon": "🌸",
    "n": "벚꽃잎",
    "d": "1km 벚꽃길에서 날아온 꽃잎.",
+   "h": "1km 꽃길이 시작되는 학교 어귀",
    "at": {
     "poi": "^제주대학교입구$"
    },
    "en": {
     "n": "Cherry petal",
-    "d": "Blown in from the one kilometer cherry road."
+    "d": "Blown in from the one kilometer cherry road.",
+    "h": "Where the 1 km blossom road begins"
    }
   },
   {
@@ -273,12 +279,14 @@
    "icon": "🌰",
    "n": "곰솔 솔방울",
    "d": "500살 넘은 산천단 곰솔 아래서 주운 솔방울.",
+   "h": "500살 넘은 소나무가 선 옛 제단 곁",
    "at": {
     "poi": "^산천단"
    },
    "en": {
     "n": "Black pine cone",
-    "d": "Picked up under the Sancheondan pines, some over 500 years old."
+    "d": "Picked up under the Sancheondan pines, some over 500 years old.",
+    "h": "Beside the old altar under 500-year-old pines"
    }
   },
   {
@@ -286,12 +294,14 @@
    "icon": "🌿",
    "n": "비자나무 잎",
    "d": "학교 나무 비자나무의 잎. 제주에서 자라는 나무다.",
+   "h": "제주에서 자라는 학교 나무가 선 큰 건물",
    "at": {
     "near": "^본관$"
    },
    "en": {
     "n": "Nutmeg yew sprig",
-    "d": "A sprig of the school tree, the Japanese nutmeg yew that grows on Jeju."
+    "d": "A sprig of the school tree, the Japanese nutmeg yew that grows on Jeju.",
+    "h": "The main building where the island's school tree grows"
    }
   },
   {
@@ -299,12 +309,14 @@
    "icon": "🖼️",
    "n": "무신도 엽서",
    "d": "내왓당 무신도 10폭 가운데 한 폭을 담은 엽서.",
+   "h": "신당 그림 열 폭을 지키는 전시관",
    "at": {
     "near": "^제주대학교 박물관$"
    },
    "en": {
     "n": "Shrine painting postcard",
-    "d": "A postcard of one of the ten Naewatdang paintings."
+    "d": "A postcard of one of the ten Naewatdang paintings.",
+    "h": "The museum that keeps ten shrine paintings"
    }
   },
   {
@@ -312,12 +324,14 @@
    "icon": "🪨",
    "n": "오름 송이 한 조각",
    "d": "권제오름 산책길에서 주운 붉은 화산석.",
+   "h": "캠퍼스 안 화산이 만든 작은 언덕",
    "at": {
     "area": "^권제오름$"
    },
    "en": {
     "n": "Oreum scoria",
-    "d": "A red volcanic pebble from the Gwonjeoreum path."
+    "d": "A red volcanic pebble from the Gwonjeoreum path.",
+    "h": "A small hill made by a volcano, right on campus"
    }
   },
   {
@@ -325,12 +339,14 @@
    "icon": "🐚",
    "n": "소라 껍데기",
    "d": "해양과학대학 실습에서 나온 소라 껍데기. 귀에 대면 바다 소리가 난다.",
+   "h": "바다를 배우는 단과대학 첫 건물",
    "at": {
     "near": "^해양과학대학 1호관$"
    },
    "en": {
     "n": "Conch shell",
-    "d": "From an ocean sciences lab. Hold it to your ear for the sea."
+    "d": "From an ocean sciences lab. Hold it to your ear for the sea.",
+    "h": "The first building of the college that studies the sea"
    }
   },
   {
@@ -338,12 +354,14 @@
    "icon": "🎫",
    "n": "백두관 식권",
    "d": "한라산 기슭에서 백두산 이름을 단 식당의 식권.",
+   "h": "북쪽 끝 산 이름을 단 식당",
    "at": {
     "poi": "^제주대학교 백두관식당$"
    },
    "en": {
     "n": "Baekdugwan meal ticket",
-    "d": "A ticket for the cafeteria named after Baekdusan, on Hallasan's slope."
+    "d": "A ticket for the cafeteria named after Baekdusan, on Hallasan's slope.",
+    "h": "The cafeteria named after a mountain in the far north"
    }
   },
   {
@@ -351,12 +369,14 @@
    "icon": "🧢",
    "n": "바람에 날린 모자",
    "d": "센 바람에 날아와 운동장 구석에 걸린 모자.",
+   "h": "바람 센 날 모자가 걸리는 운동장 구석",
    "at": {
     "area": "^대운동장$"
    },
    "en": {
     "n": "Windblown cap",
-    "d": "Blown across by a strong gust and caught in a corner of the field."
+    "d": "Blown across by a strong gust and caught in a corner of the field.",
+    "h": "A corner of the field where hats land on windy days"
    }
   },
   {
@@ -364,12 +384,14 @@
    "icon": "🎻",
    "n": "아라뮤즈홀 공연표",
    "d": "아라뮤즈홀 공연 표 반쪽.",
+   "h": "음악의 여신 이름을 단 공연장",
    "at": {
     "near": "^아라뮤즈홀$"
    },
    "en": {
     "n": "Ara Muse Hall ticket stub",
-    "d": "Half a ticket from a show at Ara Muse Hall."
+    "d": "Half a ticket from a show at Ara Muse Hall.",
+    "h": "The concert hall named after the muses"
    }
   }
  ],
@@ -390,6 +412,10 @@
     "곰솔 여덟 그루가 1964년에 천연기념물이 됐어요. 큰 나무는 500살이 넘었다니, 나보다 한참 어른이지.",
     "신이 이 나무를 타고 내려온다고 믿었대요. 솔방울 하나 떨어져 있으면 가져가요. 복 받을 거야."
    ],
+   "after": [
+    "아라연까지 다녀왔어요? 곰솔에서 연못까지, 신들 동네를 한 바퀴 돈 셈이에요.",
+    "눈 온 다음 날 아침에 산천단에 와 봐요. 곰솔 가지에 눈이 얹히면 말이 안 나와요."
+   ],
    "en": {
     "n": "Sancheondan pine walker",
     "role": "A neighbor who walks under the black pines every morning",
@@ -398,6 +424,10 @@
      "Long ago, when the climb to Baengnokdam was too rough, people set up an altar here to pray to the sky.",
      "These eight pines became a natural monument in 1964. The big one is over 500 years old, a real elder.",
      "People believed the gods came down along these trees. If you find a pinecone, take it. It'll bring you luck."
+    ],
+    "after": [
+     "You made it to Arayeon? From the old pines to the pond, you just circled the gods' neighborhood.",
+     "Come to Sancheondan the morning after a snowfall. Snow on those pine branches leaves you speechless."
     ]
    }
   },
@@ -417,6 +447,10 @@
     "5월 아라축전 땐 대운동장에 있어. 바람이 세니까 그날은 모자 꼭 눌러 써.",
     "뿔 모양 머리띠를 이 근처에서 잃어버렸는데, 보이면 너 써도 돼."
    ],
+   "after": [
+    "대운동장까지 왔구나! 바람에 모자 안 날아갔어? 제록이 뿔은 꽉 끼워서 괜찮아.",
+    "5월 아라축전 때 와. 사슴 탈 쓰고 손 흔드는 게 나야. 바로 알아볼걸?"
+   ],
    "en": {
     "n": "Jerogi mascot cheerleader",
     "role": "A cheer squad member who waves in a deer suit during the Ara Festival",
@@ -425,6 +459,10 @@
      "My name was picked in a 2024 contest: 313 out of 616 votes. Just barely a majority.",
      "During the Ara Festival in May I'm on the main field. It's windy, so hold on to your hat that day.",
      "I lost an antler headband around here. If you see it, you can wear it."
+    ],
+    "after": [
+     "You made it to the Grand Field! Did your hat survive the wind? Jerogi's antlers are on tight, so I'm fine.",
+     "Come for the Ara Festival in May. The deer waving in the suit is me. You'll know."
     ]
    }
   },
@@ -470,6 +508,10 @@
     "그래도 바다 얘기만 나오면 저도 모르게 말이 빨라져요. 섬에 있는 학교라 그런가 봐요.",
     "지난 실습에서 나온 소라 껍데기를 근처에 두고 왔어요. 귀에 대 보면 바다 소리가 나요."
    ],
+   "after": [
+    "다 돌았어요? 저는 실습 끝나고 그 오르막을 다시 올라왔어요. 다리가 바다보다 깊게 지쳤어요.",
+    "실습 끝나는 시간에 해양과학대학 앞에 와 봐요. 젖은 장비 말리는 풍경이 은근히 볼만해요."
+   ],
    "en": {
     "n": "Ocean Sciences trainee",
     "role": "A junior carrying field gear down to the bus stop",
@@ -478,6 +520,10 @@
      "Coming back is all uphill. Some people say this slope is harder than the sea.",
      "Still, whenever the ocean comes up I start talking faster. Must be because we're on an island.",
      "I left a conch shell from the last field trip nearby. Hold it to your ear and you'll hear the sea."
+    ],
+    "after": [
+     "Done with the loop? I just climbed that hill again after practicum. My legs are tired deeper than the sea.",
+     "Swing by the Ocean Sciences college when practicum ends. Rows of wet gear drying out is a quietly good view."
     ]
    }
   },
@@ -497,6 +543,10 @@
     "본관이 도서관이 되고 본부가 지금 도서관 자리로 간대요. 두 건물이 자리를 바꾸는 거죠.",
     "본관 앞 비자나무도 한번 봐 주세요. 학교 나무예요."
    ],
+   "after": [
+    "박물관까지 보셨군요. 명륜당 교실에서 시작한 학교가 이렇게 넓어진 걸 보면 괜히 뿌듯해요.",
+    "봄에 벚꽃길로 다시 들어와 보세요. 우리 땐 그 길이 졸업 앨범 첫 장이었어요."
+   ],
    "en": {
     "n": "Alumnus who remembers Myeongnyundang",
     "role": "A graduate visiting the old campus after a long time",
@@ -505,6 +555,10 @@
      "There were only four departments then: Korean, English, Law and Animal Science. They were scattered in Yongdam and Seogwipo until gathering here in Ara in 1980.",
      "They say the main building will become a library and the administration will move into the current library. The two buildings swap places.",
      "Take a look at the nutmeg yew by the main building too. It's the school tree."
+    ],
+    "after": [
+     "You saw the museum too. A school that started in a borrowed classroom, grown this big. It makes me a little proud.",
+     "Come back in spring by the blossom road. In my day that road was the first page of the yearbook."
     ]
    }
   }
