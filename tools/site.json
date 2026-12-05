@@ -44,7 +44,7 @@
   ]
  ],
  "overrides": {
-  "사범대학2호관": {"fl": 4, "en": "College of Education Hall 2", "fs": "ribbon"}
+  "사범대학2호관": {"fl": 4, "h": 16.4, "en": "College of Education Hall 2", "fs": "ribbon"}
  },
  "overrides_osm": {
   "471490497": {"fl": 5, "h": 20.5, "en": "Main Administration Building", "fs": "stone"},
