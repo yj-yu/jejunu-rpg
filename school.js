@@ -17,10 +17,10 @@ window.SCHOOL = {
   "Ara campus"
  ],
  "start": [
-  9,
-  -56
+  -67.7,
+  -481.1
  ],
- "yaw": -1.043,
+ "yaw": -0.06,
  "titles": [
   [
    1,
@@ -207,8 +207,24 @@ Object.assign(window.SCHOOL, {
 
 /* school-landmarks: 대표 랜드마크(campus-landmarks.js가 읽는다). 자리는 OSM 노드와 길, 모양은 공개 자료 설명을 보고 단순화한 것 */
 window.SCHOOL.landmarks = [
- {"id": "gate", "kind": "gate", "style": "parts", "at": [-70, -473.2], "name": ["제주대학교 정문", "JNU Main Gate"], "plate": ["제주대학교", "JEJU NATIONAL UNIVERSITY"], "about": ["아라캠퍼스 입구는 따로 문을 세우지 않은 넓은 로터리예요. 길가에 구멍 숭숭한 현무암 이름돌과 낮은 돌담이 있어요.", "Ara campus opens onto a wide roundabout with no gate frame. A porous basalt name stone and low stone walls line the roadside."], "w": 8, "parts": [{"t": "ball", "s": [1, 1], "p": [-11, 1.1, 1], "c": "#3c3b39", "k": [2.4, 1.3, 1.1]}, {"t": "plate", "s": [3.6, 0.8], "p": [-11, 1.3, 2.15], "bg": "#3c3b39", "fg": "#efeae0"}, {"t": "box", "s": [10, 1.0, 0.7], "p": [-18, 0.5, 0], "c": "#45433f", "rep": [1, 0, 0, 0]}, {"t": "ball", "s": [0.35, 1], "p": [-14, 1.1, 0], "c": "#4b4945", "rep": [8, -1.1, 0, 0]}, {"t": "box", "s": [10, 1.0, 0.7], "p": [18, 0.5, 0], "c": "#45433f"}, {"t": "ball", "s": [0.35, 1], "p": [14, 1.1, 0], "c": "#4b4945", "rep": [8, 1.1, 0, 0]}]},
- {"id": "hareubang", "kind": "hareubang", "at": [-50, -450], "name": ["돌하르방 한 쌍", "Pair of Dol Hareubang"], "about": ["제주 어디서나 만나는 돌하르방. 게임에서는 정문 안쪽에 한 쌍을 세워 두었어요.", "Stone grandfathers found all over Jeju. In the game a pair stands just inside the main gate."], "model": "models/landmarks/hareubang.json", "mh": 2.6},
+ {"id": "gate", "kind": "gate", "style": "parts", "at": [-70, -473.2], "name": ["제주대학교 정문", "JNU Main Gate"], "plate": ["제주대학교", "JEJU NATIONAL UNIVERSITY"], "about": ["아라캠퍼스 입구는 따로 문을 세우지 않은 넓은 로터리예요. 길가에 구멍 숭숭한 현무암 이름돌과 석주, 낮은 돌담이 이어져 있어요.", "Ara campus opens onto a wide roundabout with no gate frame. A porous basalt name stone, basalt bollards, and low stone walls line the roadside."], "w": 8, "parts": [
+   {"t": "box", "s": [5.4, 0.45, 2.8], "p": [-11, 0.22, 1], "c": "#2e2d2b"},
+   {"t": "ball", "s": [1, 1], "p": [-11, 1.35, 1], "c": "#3c3b39", "k": [2.4, 1.3, 1.1]},
+   {"t": "plate", "s": [3.6, 0.8], "p": [-11, 1.55, 2.15], "bg": "#3c3b39", "fg": "#efeae0"},
+   {"t": "box", "s": [4.0, 0.4, 2.2], "p": [11, 0.2, 1], "c": "#2e2d2b"},
+   {"t": "ball", "s": [1, 1], "p": [11, 1.05, 1], "c": "#3c3b39", "k": [1.8, 1.0, 1.0]},
+   {"t": "box", "s": [1.2, 2.6, 1.2], "p": [8.2, 1.3, 0], "c": "#353431", "m": 1},
+   {"t": "box", "s": [1.35, 0.25, 1.35], "p": [8.2, 2.7, 0], "c": "#4c4a46", "m": 1},
+   {"t": "box", "s": [1.26, 0.22, 1.26], "p": [8.2, 2.15, 0], "c": "main", "m": 1},
+   {"t": "box", "s": [1.26, 0.12, 1.26], "p": [8.2, 1.92, 0], "c": "accent", "m": 1},
+   {"t": "box", "s": [10, 1.0, 0.7], "p": [-18, 0.5, 0], "c": "#45433f"},
+   {"t": "ball", "s": [0.35, 1], "p": [-14, 1.1, 0], "c": "#4b4945", "rep": [8, -1.1, 0, 0]},
+   {"t": "box", "s": [10, 1.0, 0.7], "p": [18, 0.5, 0], "c": "#45433f"},
+   {"t": "ball", "s": [0.35, 1], "p": [14, 1.1, 0], "c": "#4b4945", "rep": [8, 1.1, 0, 0]}
+ ]},
+ {"id": "hareubang", "kind": "hareubang", "at": [-69.3, -448], "w": 12, "rot": 180, "name": ["돌하르방 한 쌍", "Pair of Dol Hareubang"], "about": ["제주 어디서나 만나는 돌하르방. 정문 진입로 양쪽에 한 쌍이 나란히 서서 캠퍼스로 들어오는 이들을 맞아요.", "Stone grandfathers found all over Jeju. A pair flanks the main avenue just inside the gate to welcome visitors."], "model": "models/landmarks/hareubang.json", "mh": 2.6},
+ {"id": "motto", "kind": "obelisk", "at": [-12, -160], "h": 11, "r": 1.1, "color": "#45433f", "accent": "#0066b3", "name": ["교훈탑", "Motto Tower"], "plate": ["진리·정의·창조", "TRUTH·JUSTICE·CREATION"], "about": ["본관 앞 잔디광장에 세워진 제주대학교 교훈탑이에요. '진리·정의·창조'의 건학 이념을 담고 있어요.", "The JNU Motto Tower on the front lawn of the Main Building, inscribed with Truth, Justice, and Creation."]},
+ {"id": "arayeon", "kind": "stele", "at": [-127, -64], "w": 2.6, "h": 2.4, "color": "#3c3b39", "rot": -90, "name": ["아라연", "Arayeon Pond"], "plate": ["아라연", "ARAYEON"], "about": ["학생회관과 체육관 사이 숲속에 자리한 작은 연못 아라연이에요. 현무암 돌담과 벤치가 둘러싸고 있어요.", "Arayeon is a quiet pond nestled between the Student Center and Gymnasium, framed by Jeju basalt stones and benches."]},
  {"id": "mascot", "kind": "animal", "at": [30, -40]}
 ];
 
