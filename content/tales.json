@@ -226,6 +226,80 @@
     "n": "A Day at the Island University",
     "intro": "In tangerine season a bag of them always seems to be going around, and there's always a friend whose eyes light up at any mention of the sea. Walk a day that only happens at an island school."
    }
+  },
+  {
+   "id": "sciencepark",
+   "icon": "💻",
+   "n": "귤밭 옆 인터넷 마을",
+   "intro": "학교 동쪽 너머엔 인터넷 회사들이 모인 첨단과학기술단지가 있다. 섬에서 인터넷 일을 해 보자던 작은 실험이 어떻게 동네 하나가 되었는지 걸어 보자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {
+      "near": "^정보통신원$"
+     },
+     "n": "정보통신원",
+     "t": "학교 인터넷을 돌보는 곳에서 시작하자. 2004년 4월 9일, 서울의 한 인터넷 회사가 애월읍 펜션 하나를 고쳐 연구소를 열었다. 섬에서도 인터넷 일을 할 수 있을지 알아보는 '즐거운 실험'이었다.",
+     "en": {
+      "n": "Information and Communication Center",
+      "t": "Start where the campus internet is looked after. On April 9, 2004, an internet company from Seoul fixed up a guesthouse in Aewol and opened a lab there. It was called the 'happy experiment': could internet work be done from the island?"
+     }
+    },
+    {
+     "at": {
+      "poi": "^카카오$"
+     },
+     "n": "스페이스닷원",
+     "t": "실험은 8년 만에 본사가 되었다. 2012년 4월 첨단과학기술단지에 본사 건물이 문을 열었고, 실험 10주년인 2014년 4월 9일엔 두 번째 건물이 옆에 섰다. 직원 아이를 180명까지 맡는 어린이집도 같이 지었다.",
+     "en": {
+      "n": "Space.1",
+      "t": "Eight years later the experiment had become a headquarters. The main building opened in the science park in April 2012, and on April 9, 2014, the experiment's tenth birthday, a second building went up next door, along with a daycare for up to 180 employees' kids."
+     }
+    },
+    {
+     "at": {
+      "poi": "^이스트소프트$"
+     },
+     "n": "이웃 회사들",
+     "t": "한 회사로 끝나지 않았다. 2023년 기사 기준으로 1단지 땅을 산 회사가 25곳, 지원 건물을 빌려 쓰는 회사가 173곳이고 일하는 사람은 3천 명이 넘는다.",
+     "en": {
+      "n": "The neighbors",
+      "t": "It didn't stop at one company. As of a 2023 report, 25 companies had bought land in the first complex, 173 rented space in the support buildings, and more than 3,000 people worked there."
+     }
+    },
+    {
+     "at": {
+      "poi": "^제주국제자유도시 개발센터$"
+     },
+     "n": "다음 단지",
+     "t": "단지를 만들고 꾸리는 곳은 제주국제자유도시개발센터다. 2016년부터 2단지를 추진해 2027년 완공을 목표로 하고 있다. 2022년 12월 16일엔 본사 땅 12만 7천 제곱미터를 협업 공간으로 다시 짓는 약속도 맺었다.",
+     "en": {
+      "n": "The next complex",
+      "t": "The park is built and run by the Jeju Free International City Development Center. It has pushed a second complex since 2016, aiming to finish in 2027, and on December 16, 2022 it signed a plan to rebuild the 127,000 square meter headquarters site as a shared workspace."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "섬에서 인터넷 일을 해 보자던 '즐거운 실험'은 처음 어디서 시작했을까요?",
+    "o": [
+     "애월읍 펜션",
+     "한라산 대피소",
+     "제주항 여객선"
+    ],
+    "a": 0,
+    "en": {
+     "q": "Where did the 'happy experiment' of doing internet work on the island first begin?",
+     "o": [
+      "A guesthouse in Aewol",
+      "A Hallasan shelter",
+      "A ferry at Jeju Port"
+     ]
+    }
+   },
+   "en": {
+    "n": "The Internet Village Next to the Tangerine Fields",
+    "intro": "East of campus is a science park full of internet companies. Walk how a small experiment in working from the island turned into a whole neighborhood."
+   }
   }
  ],
  "finds": [
@@ -393,6 +467,21 @@
     "d": "Half a ticket from a show at Ara Muse Hall.",
     "h": "The concert hall named after the muses"
    }
+  },
+  {
+   "id": "pensionkey",
+   "icon": "🔑",
+   "n": "펜션 방 열쇠",
+   "d": "애월 펜션 연구소 시절을 기념하는 낡은 열쇠고리 모형.",
+   "h": "인터넷 회사들이 모인 언덕",
+   "at": {
+    "poi": "^카카오$"
+   },
+   "en": {
+    "n": "Guesthouse room key",
+    "d": "A replica key ring remembering the days when the lab was a guesthouse in Aewol.",
+    "h": "The hill where the internet companies gathered"
+   }
   }
  ],
  "folks": [
@@ -559,6 +648,39 @@
     "after": [
      "You saw the museum too. A school that started in a borrowed classroom, grown this big. It makes me a little proud.",
      "Come back in spring by the blossom road. In my day that road was the first page of the yearbook."
+    ]
+   }
+  },
+  {
+   "id": "parkdev",
+   "icon": "🧑‍💻",
+   "n": "첨단단지 출근길 개발자",
+   "role": "학교 앞에서 버스를 내려 언덕을 오르는 개발자",
+   "at": {
+    "poi": "^이스트소프트$"
+   },
+   "trail": "sciencepark",
+   "find": "pensionkey",
+   "lines": [
+    "회사 창밖으로 한라산이 보여요. 회의가 길어지면 다들 산만 봐요.",
+    "점심엔 학교 앞까지 내려가요. 학생 식당 앞 줄에 서면 다시 학생이 된 기분이에요.",
+    "이 언덕 회사들도 처음엔 펜션 방 하나에서 시작했대요. 그 열쇠 모형이 근처 어딘가 있다던데요."
+   ],
+   "after": [
+    "다 걸었어요? 펜션에서 단지까지 10년이 안 걸렸다니, 제 사이드 프로젝트는 아직 펜션 단계예요.",
+    "퇴근길에 학교 운동장을 한 바퀴 도는 사람도 많아요. 저는 버스를 한 바퀴 놓쳐요."
+   ],
+   "en": {
+    "n": "Science park commuter developer",
+    "role": "A developer who gets off the bus by campus and walks up the hill",
+    "lines": [
+     "You can see Hallasan from the office window. When meetings drag on, everyone just stares at the mountain.",
+     "At lunch I walk down to campus. Standing in the cafeteria line makes me feel like a student again.",
+     "They say the companies on this hill started in a single guesthouse room. Supposedly a replica of that key is somewhere nearby."
+    ],
+    "after": [
+     "Finished the walk? Guesthouse to science park in under ten years. My side project is still at the guesthouse stage.",
+     "Lots of people jog a lap of the campus field after work. I usually miss a lap of the bus."
     ]
    }
   }
