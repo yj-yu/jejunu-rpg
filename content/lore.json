@@ -84,6 +84,21 @@
   {
    "t": "한라산에 첫눈 내린 날엔 수업 시작 전에 다들 창밖부터 봐요.",
    "en": "On the day of Hallasan's first snow, everyone looks out the window before class starts."
+  },
+  {
+   "rx": "^해양과학대학 1호관$",
+   "t": "봉사 준비팀 기록표는 빈칸도 중요해요. 못 본 건 못 봤다고 적는 게 제일 정확하죠.",
+   "en": "Blank fields matter on our volunteer team's sheet. If you didn't see something, say so."
+  },
+  {
+   "rx": "^해양과학대학 3호관$",
+   "t": "집게보다 중요한 장비요? 위험한 곳에 안 들어가는 판단력이죠.",
+   "en": "Equipment more important than litter pickers? The judgment to stay out of dangerous places."
+  },
+  {
+   "rx": "^학생회관$",
+   "t": "가상의 바다 지킴이 부스에 들러 봐요. 바다 사진 대신 우리가 직접 만든 관찰표가 주인공이에요.",
+   "en": "Visit the fictional coast volunteer booth. Our handmade observation sheets are the stars, not ocean photos."
   }
  ],
  "near": [

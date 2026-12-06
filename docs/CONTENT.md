@@ -42,3 +42,8 @@
 | 통번역대학원 2000년 3월 개원(국립대 처음), 제주대학교병원 2009년 아라동 이전, 3,000톤급 실습선 아라호, 수의과대학 2018년 2주기 인증(국립 수의대 처음) | 제주대학교 영문 안내서(Times Higher Education 게재) https://www.timeshighereducation.com/sites/default/files/institution_downloads/jeju-jnu_prospectus_the_great_step_english_0.pdf (2026-12-04 확인) |
 
 `content/lore.json`에 새로 더한 near, talk 대사는 지어낸 분위기 문장이다. 확인된 사실은 facts.json에만 넣었다.
+
+## 해안 봉사 준비팀과 학생회관 (2026-12-07)
+- 실제 사례: 2026-09-18 제주대 수산생명의학과 및 지구해양과학과 학생회와 JDC가 행원리 해안 정화 봉사를 진행했다. JDC 2026-09-21 https://www.jdcenter.com/prcenter/new.cs?action=view&artiId=36652 , 제주도민일보 2026-09-21 https://www.jejudomin.co.kr/news/articleView.html?idxno=400382 . 역할, NPC, 아라연 모의 관찰과 전시 부스는 게임 창작이며 행원리 실지형을 추가한 것이 아니다.
+- 건물: 2025 대학생활안내 51쪽 학생회관 지상 4층 https://fliphtml5.com/qmkjl/iqve/2025_%EB%8C%80%ED%95%99%EC%83%9D%ED%99%9C%EC%95%88%EB%82%B4_2/51/ , 건축물대장 기반 공개 조회 https://heyzip.kr/building/5011011700100010000 에서도 4층. 기존 OSM way 471697621의 윤곽과 중심을 보존하고 site.json과 생성 데이터의 층수를 3→4, 높이는 공용 산식 3.8m/층+1.2m로 12.6→16.4m(추정) 적용. 실측 및 외벽, 창호, 출입구, 지붕, 거리 사진 미검증. 새 이미지나 텍스처 사용 없음.
+- 공식 캠퍼스맵 https://www.jejunu.ac.kr/schoolinfo/campinfo/campusmap.htm 및 위키백과 https://ko.wikipedia.org/wiki/제주대학교 참고. 나무위키 원문 접근 실패.
