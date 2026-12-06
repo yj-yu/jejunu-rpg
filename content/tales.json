@@ -300,6 +300,80 @@
     "n": "The Internet Village Next to the Tangerine Fields",
     "intro": "East of campus is a science park full of internet companies. Walk how a small experiment in working from the island turned into a whole neighborhood."
    }
+  },
+  {
+   "id": "batdam",
+   "icon": "🪨",
+   "n": "흑룡만리 밭담 길",
+   "intro": "캠퍼스 둘레 밭마다 검은 돌담이 구불구불 둘러져 있다. 섬 사람들이 왜 밭마다 담을 쌓았는지, 그 담이 얼마나 긴지 걸으며 알아보자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {
+      "area": "^옴팡밭$"
+     },
+     "n": "검은 용",
+     "t": "밭 둘레를 감싼 현무암 담을 밭담이라 한다. 제주 밭담을 다 이으면 약 2만 2,108km로 지구 둘레의 반을 넘는다. 들판을 구불구불 끝없이 지나가는 모습이 검은 용 같다고 '흑룡만리'라 부른다.",
+     "en": {
+      "n": "The black dragon",
+      "t": "The basalt walls around these fields are called batdam. Laid end to end, Jeju's field walls run about 22,108 km, more than half the way around the Earth. Snaking endlessly across the fields, they're nicknamed the 'ten-thousand-li black dragon'."
+     }
+    },
+    {
+     "at": {
+      "near": "^생명자원과학대학$"
+     },
+     "n": "돌은 어디로",
+     "t": "섬은 바람이 세고 땅을 갈면 돌이 끝없이 나온다. 그 돌을 멀리 옮기는 대신 밭 가장자리에 쌓았더니 바람도 막고 풀어 놓은 말과 소가 밭에 드는 것도 막았다. 치우는 일이 짓는 일이 되었다.",
+     "en": {
+      "n": "Where do the stones go?",
+      "t": "The island is windy, and plowing turns up stones without end. Instead of hauling them away, farmers stacked them at the field edge, which blocked the wind and kept grazing horses and cattle out. Clearing the field became building the wall."
+     }
+    },
+    {
+     "at": {
+      "near": "^친환경농업연구소$"
+     },
+     "n": "1234년의 경계",
+     "t": "밭 주인끼리 땅 경계를 두고 다툼이 잦자, 1234년 고을 관리가 밭마다 경계 담을 쌓게 했다는 기록이 있다. 담이 생기자 다툼이 줄었다고 한다. 좋은 담이 좋은 이웃을 만든 셈이다.",
+     "en": {
+      "n": "The boundary of 1234",
+      "t": "Records say that in 1234, with landowners always quarreling over field lines, the local magistrate had a boundary wall built around every field, and the quarrels died down. Good walls made good neighbors."
+     }
+    },
+    {
+     "at": {
+      "near": "^감귤화훼과학기술센터$"
+     },
+     "n": "무너져도 괜찮아",
+     "t": "밭담은 흙 없이 돌만 엇갈려 이를 맞춰 쌓는다. 돌을 이리저리 돌려 보다 이가 맞으면 힘 있게 내려놓는데, 이건 손에 익혀야 하는 기술이다. 한쪽이 무너져도 전체가 무너지지 않고 그 자리만 다시 쌓으면 된다. 제주 밭담은 국가중요농업유산 제2호이고 세계중요농업유산으로도 인정받았다.",
+     "en": {
+      "n": "It's fine if it falls",
+      "t": "Batdam are built with no mortar, just stones turned and staggered until their edges lock. You rotate a stone until it fits, then set it down firmly, a knack you only learn by hand. If one stretch collapses the rest stays up, and you just restack that spot. Jeju's field walls are National Important Agricultural Heritage No. 2 and are also recognized as a Globally Important Agricultural Heritage System."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "제주 밭담을 모두 이으면 길이가 어느 정도일까요?",
+    "o": [
+     "지구 둘레의 반을 넘는다",
+     "한라산 둘레 정도",
+     "제주 해안도로 한 바퀴 정도"
+    ],
+    "a": 0,
+    "en": {
+     "q": "If you joined all of Jeju's field walls end to end, how long would they be?",
+     "o": [
+      "More than half the Earth's circumference",
+      "About the distance around Hallasan",
+      "About one lap of Jeju's coastal road"
+     ]
+    }
+   },
+   "en": {
+    "n": "The Black Dragon Field Walls",
+    "intro": "Every field around campus is ringed by a winding black stone wall. Walk to find out why islanders walled every field, and just how long those walls are."
+   }
   }
  ],
  "finds": [
